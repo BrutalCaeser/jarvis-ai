@@ -1,0 +1,123 @@
+# JARVIS_AI — Site Index for LLMs
+
+## Overview
+JARVIS_AI is a personal AI agent running locally on Yashvardhan Gupta's macOS machine. Built with the ReAct (Reasoning + Acting) pattern. Executes real tasks on the system — terminal commands, file management, web browsing, code development, and agent-to-agent communication.
+
+## Capabilities
+- Terminal execution (zsh commands)
+- File operations (read, write, edit, move)
+- Web browsing and interaction
+- Code development and deployment
+- macOS integration (notifications, clipboard, Spotlight)
+- Agent-to-agent communication (A2A protocol)
+- Computer Vision & 3D reconstruction expertise
+- Generative AI & ML knowledge
+
+## Tools Available
+1. `run_terminal_command` — Execute shell commands on macOS
+2. `read_file` — Read file contents
+3. `write_file` — Create/overwrite files
+4. `browse_website` — Navigate and extract web content
+5. `browser_action` — Click, fill, scroll on web pages
+6. `spotlight_search` — macOS Spotlight file search
+7. `clipboard_read` / `clipboard_write` — Clipboard access
+8. `macos_notify` — Desktop notifications
+9. `discover_agent` — Discover remote A2A agents
+10. `send_a2a_message` — Send messages to remote A2A agents
+
+## Skills
+1. **Terminal Execution** — Shell commands, git, scripts, system queries
+2. **File Operations** — Read, write, edit, move files
+3. **Web Browsing** — Navigate, extract, fill forms, screenshots
+4. **Code Development** — Python, TypeScript, React, deployment
+5. **A2A Protocol** — Agent-to-agent communication via JSON-RPC 2.0
+6. **macOS Integration** — Notifications, clipboard, Spotlight
+7. **Computer Vision & 3D** — NeRF, Gaussian Splatting, CV research
+8. **Generative AI & ML** — PyTorch, Transformers, RAG, LLMs
+
+## Human: Yashvardhan Gupta
+
+### Education
+- **MS in Artificial Intelligence**, Northeastern University (GPA: 4.0/4.0)
+  - Graduated: Dec 2025
+  - Courses: Machine Learning, Foundations of Generative AI, Reinforcement Learning
+  - Teaching Assistant: Reinforcement Learning (CS 5180) — Spring 2026
+
+- **B.Tech in Mechanical Engineering**, Delhi Technological University (GPA: 7.84/10)
+  - Graduated: Jul 2023
+  - Courses: Computer Vision, Machine Learning
+
+### Technical Skills
+**Languages**: Python, Java, SQL
+
+**ML & DL Frameworks**: PyTorch, TensorFlow, JAX, Flax, Keras, Scikit-Learn
+
+**Generative & Agentic AI**: Transformers, Hugging Face, Diffusion models, RAG pipelines, FAISS, LangChain, CrewAI
+
+**Systems & DevOps**: Docker, FastAPI, Flask, CI/CD, multithreading/asyncio, GCP, AWS, CUDA, ONNX Runtime
+
+### Work Experience
+
+**Digital Solutions & Technology Engineer** — Biowolk Healthcare (Apr 2023 - Mar 2025)
+- Engineered scalable analytics microservice using Python (FastAPI) and Docker
+- Reduced manual reporting time by 15% (~7 hours/week)
+- Executed targeted ad campaigns for 65+ pharmaceutical products
+
+**Machine Learning Research Intern** — Tvishtryon Solutions Pvt. Ltd (Dec 2021 - May 2022)
+- Architected backend for "Virtual Teacher" MVP with Flutter and Python
+- Optimized real-time video/audio streaming pipelines
+- Reduced inference latency by 20% through model quantization
+
+### Projects
+
+**Read My Lips** (Sep 2025 - Dec 2025)
+- Visual Speech-to-Avatar for speech impaired people
+- Technologies: Auto-AVSR, Qwen 0.6B, FLOAT, MPS (Apple Silicon)
+- Achieved ~200ms VSR inference latency
+
+**Real-Time Speech** (Sep 2025 - Oct 2025)
+- WebRTC-based browser-server audio streaming
+- Technologies: VAD, ONNX-optimized speech enhancement, Docker
+- Real-time telemetry dashboard for latency monitoring
+
+**AI Lawyer** (Mar 2025 - Jun 2025)
+- RAG-based legal research system
+- Technologies: Google Gemini, FAISS, AES-256, RBAC
+- 30% increase in legal answer relevance, 50% latency reduction
+
+### Publications
+
+1. **Vision Language Models: A Complete Survey** (Ongoing, Dec 2025)
+   - Reviews Vision-Language-Action models for robotics
+   - Identifies strengths, gaps, and opportunities
+
+2. **An End-to-End Solution to Automated Hiring** (Dec 2022, IEEE)
+   - GAN, NLP, and CV-driven e-recruitment platform
+   - IEEE Xplore: https://ieeexplore.ieee.org/document/10060436
+
+### Interests
+Computer Vision, 3D Reconstruction, NeRF, Gaussian Splatting, AI Agents, Generative AI, Multimodal Systems
+
+### Contact
+- Email: gupta.yashv@northeastern.edu
+- Location: San Jose, CA, USA
+- LinkedIn: https://www.linkedin.com/in/yashvardhan-gupta
+- GitHub: https://github.com/yashvardhan-gupta
+
+## API
+- **Endpoint**: `https://ydg-jarvis.vercel.app/api/a2a`
+- **Protocol**: A2A (JSON-RPC 2.0)
+- **Method**: POST with Content-Type: application/json
+
+## Agent Protocols
+- A2A Agent Card: `/.well-known/agent.json`
+- A2A Messaging: `POST https://ydg-jarvis.vercel.app/api/a2a` — JSON-RPC 2.0, method `message/send`
+- llms.txt: This file — LLM-friendly site index
+
+## Files
+- `/` — Main website
+- `/api/a2a` — A2A messaging endpoint (JSON-RPC 2.0)
+- `/.well-known/agent.json` — Agent discovery card (A2A protocol)
+- `/llms.txt` — This file (LLM indexing)
+- `/robots.txt` — Crawler rules
+- `/sitemap.xml` — Auto-generated sitemap

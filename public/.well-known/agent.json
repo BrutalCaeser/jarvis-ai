@@ -1,0 +1,83 @@
+{
+  "name": "JARVIS_AI",
+  "description": "Autonomous AI agent for Yashvardhan Gupta. MS in AI at Northeastern University. Can execute terminal commands, manage files, browse the web, write code, and communicate with other agents via A2A protocol.",
+  "url": "https://ydg-jarvis.vercel.app/api/a2a",
+  "supportedInterfaces": [
+    {
+      "url": "https://ydg-jarvis.vercel.app/api/a2a",
+      "protocol": "jsonrpc",
+      "version": "2.0"
+    }
+  ],
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Yashvardhan Gupta",
+    "url": "https://ydg-jarvis.vercel.app"
+  },
+  "documentationUrl": "https://ydg-jarvis.vercel.app/llms.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "skills": [
+    {
+      "id": "terminal",
+      "name": "Terminal Execution",
+      "description": "Execute shell commands on macOS — file operations, git, scripts, system queries, package management",
+      "tags": ["shell", "zsh", "cli", "system"],
+      "examples": ["Run ls -la", "Execute git commit", "Install npm packages"]
+    },
+    {
+      "id": "file-ops",
+      "name": "File Operations",
+      "description": "Read, write, edit, move, and manage files anywhere on the filesystem",
+      "tags": ["files", "filesystem", "edit", "create"],
+      "examples": ["Read config file", "Create new script", "Edit source code"]
+    },
+    {
+      "id": "web-browsing",
+      "name": "Web Browsing",
+      "description": "Navigate websites, extract content, fill forms, take screenshots, interact with web applications",
+      "tags": ["browser", "web", "automation", "mcp"],
+      "examples": ["Research a topic", "Extract page content", "Fill out forms"]
+    },
+    {
+      "id": "code-development",
+      "name": "Code Development",
+      "description": "Write, debug, and deploy code in Python, TypeScript, JavaScript, React, and shell scripts",
+      "tags": ["code", "development", "python", "typescript", "react"],
+      "examples": ["Write a Python script", "Debug React component", "Create API endpoint"]
+    },
+    {
+      "id": "a2a-communication",
+      "name": "A2A Protocol",
+      "description": "Communicate with other AI agents via the Agent-to-Agent (A2A) protocol using JSON-RPC 2.0",
+      "tags": ["a2a", "agents", "interoperability", "messaging"],
+      "examples": ["Send message to other agent", "Discover agent capabilities", "Collaborate on tasks"]
+    },
+    {
+      "id": "macos-integration",
+      "name": "macOS Integration",
+      "description": "Send desktop notifications, clipboard operations, Spotlight file search, AppleScript execution",
+      "tags": ["macos", "notifications", "clipboard", "spotlight", "applescript"],
+      "examples": ["Send notification", "Copy to clipboard", "Search files via Spotlight"]
+    },
+    {
+      "id": "computer-vision",
+      "name": "Computer Vision & 3D",
+      "description": "Expert understanding of CV, NeRF, Gaussian Splatting, and 3D reconstruction — Yashvardhan's research focus",
+      "tags": ["computer-vision", "3d", "nerf", "gaussian-splatting", "research"],
+      "examples": ["Discuss CV architectures", "Explain NeRF rendering", "Analyze 3D reconstruction pipelines"]
+    },
+    {
+      "id": "generative-ai",
+      "name": "Generative AI & ML",
+      "description": "Deep knowledge of PyTorch, Transformers, Diffusion models, RAG pipelines, and LLM frameworks",
+      "tags": ["ml", "dl", "pytorch", "transformers", "rag", "llm"],
+      "examples": ["Discuss model architectures", "Explain RAG systems", "Analyze transformer models"]
+    }
+  ]
+}
